@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Gabriel</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #121212; /* fundo quase preto */
+      font-family: "Segoe UI", sans-serif;
+      color: #e0e0e0;
+    }
+
+    h1 {
+      color: #90caf9; /* azul claro sobre fundo escuro */
+      font-weight: bold;
+    }
+
+    .card {
+      background-color: #1e1e1e; /* cinza escuro */
+      border: 1px solid #2c2c2c;
+      border-radius: 12px;
+      transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+      color: #f5f5f5;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    }
+
+    .btn-custom {
+      background-color: #0d47a1; /* azul marinho */
+      border: none;
+      border-radius: 6px;
+      transition: background-color 0.3s ease-in-out;
+    }
+
+    .btn-custom:hover {
+      background-color: #1565c0; /* azul mais claro no hover */
+    }
+
+    .card-text {
+      color: #bdbdbd; /* cinza claro para contraste */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container py-5">
+    <h1 class="text-center mb-5">Portfólio de Gabriel</h1>
+
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow-sm">
+          <img src="assets/img/projeto1.png" class="card-img-top" alt="Projeto 1">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Aula 1 - Bootstrap</h5>
+            <p class="card-text">Projeto com tema livre. O tema escolhido foi um modelo para um site fictício da livraria.</p>
+            <a href="https://gabrielbrumatto.github.io/Aula-1---Bootstrap/" class="btn btn-custom text-white mt-auto" target="_blank">Ver Projeto</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow-sm">
+          <img src="assets/img/projeto2.png" class="card-img-top" alt="Projeto 2">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Aula 2 - Bootstrap</h5>
+            <p class="card-text">Projeto sobre uma academia fictícia utilizando os componentes do Bootstrap.</p>
+            <a href="https://gabrielbrumatto.github.io/FIT-CLASS---BOOTSTRAP/?authuser=0" class="btn btn-custom text-white mt-auto" target="_blank">Ver Projeto</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow-sm">
+          <img src="assets/img/projeto3.png" class="card-img-top" alt="Projeto 3">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Aula 3 - Bootstrap</h5>
+            <p class="card-text">Projeto com tema livre, utilizando os componentes do Bootstrap.</p>
+            <a href="https://gabrielbrumatto.github.io/Aula-3---Bootstrap/?authuser=0" class="btn btn-custom text-white mt-auto" target="_blank">Ver Projeto</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow-sm">
+          <img src="assets/img/projeto4.png" class="card-img-top" alt="Projeto 4">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">TCC - Site</h5>
+            <p class="card-text">Parte prática do TCC, relacionado com a monografia.</p>
+            <a href="https://algoritmer.infinityfree.me/?i=1" class="btn btn-custom text-white mt-auto" target="_blank">Ver Projeto</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
